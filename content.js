@@ -8,6 +8,7 @@ document.addEventListener("DOMContentLoaded", function () {
             additionalData.style.display = 'block';
         });
     });
+    
 });
 function goBack() {
     window.history.back();}
